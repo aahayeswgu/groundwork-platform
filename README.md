@@ -8,6 +8,8 @@ Groundwork pulls territory, accounts, leads, and visit tracking into one place, 
 a day and work it without losing the thread. It started as a passion project and turned into real
 client work.
 
+![Groundwork - territory, pins, and route (illustrative, fictional data)](docs/groundwork-map.svg)
+
 ## How it's put together
 
 High level only.
