@@ -8,7 +8,7 @@ Groundwork pulls territory, accounts, leads, and visit tracking into one place, 
 a day and work it without losing the thread. It started as a passion project and turned into real
 client work.
 
-![Groundwork - territory, pins, and route (illustrative, fictional data)](docs/groundwork-map.svg)
+![Groundwork - territory, pins, and route (illustrative, fictional data)](docs/groundwork-map.png)
 
 ## How it's put together
 
@@ -32,3 +32,7 @@ Private product and client work, so the code stays private. This is a short over
 is and why I built it.
 
 Built by Tracecast LLC.
+
+---
+
+![Tracecast LLC - custom signal engines for B2B](docs/tracecast-logo.png)
