@@ -12,7 +12,7 @@ client work.
 
 ## How it's put together
 
-High level only.
+
 
 ```
 groundwork/
