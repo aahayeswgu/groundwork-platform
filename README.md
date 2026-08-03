@@ -22,6 +22,8 @@ client work.
   record.
 - **Ask AI.** A built-in assistant that answers questions against the rep's own book of business.
 
+![A rep's day in Groundwork, from planning to logging visits](docs/rep-day.png)
+
 ## Two builds
 
 **v1** is a single-file progressive web app, roughly 12,000 lines, built fast and shaped
