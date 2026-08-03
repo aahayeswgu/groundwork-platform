@@ -32,7 +32,3 @@ Private product and client work, so the code stays private. This is a short over
 is and why I built it.
 
 Built by Tracecast LLC.
-
----
-
-![Tracecast LLC - custom signal engines for B2B](docs/tracecast-logo.png)
