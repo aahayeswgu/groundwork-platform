@@ -8,18 +8,18 @@ Groundwork pulls territory, accounts, leads, and visit tracking into one place, 
 a day and work it without losing the thread. It started as a passion project and turned into real
 client work.
 
-[![Groundwork - territory, pins, and route (illustrative, fictional data)](docs/groundwork-map.png)](https://groundwork-tampa.vercel.app)
+[![Groundwork territory, pins, and route (illustrative, fictional data)](docs/groundwork-map.png)](https://groundwork-tampa.vercel.app)
 
 ## What it does
 
 - **Map-first CRM.** Every account and lead lives as a pin on the territory map, with status,
-  notes, and a visit history. The map is the workspace, not a feature bolted onto a list view.
+  notes, and a visit history. The map is the main workspace.
 - **Prospecting.** Discover new businesses around the current route and turn them into pins
   without leaving the map.
 - **Route planning.** Build the day's route across the pins that matter, then hand off to
   turn-by-turn navigation.
 - **Card autofill.** Photograph a business card and AI vision reads it straight into a contact
-  record. No retyping in a parking lot.
+  record.
 - **Ask AI.** A built-in assistant that answers questions against the rep's own book of business.
 
 ## Two builds
@@ -35,8 +35,8 @@ queue so deletes survive offline gaps.
 
 ## In the field
 
-Built for and in daily use by a working account manager at a Tampa-area services firm. Features
-earned their place by surviving real field days, and the ones that did not got cut.
+Built for and in daily use by a working account manager at a Tampa-area services firm. Features stayed if they held up
+during real field days and were cut if they did not.
 
 ## Tech
 
